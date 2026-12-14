@@ -1,4 +1,4 @@
-/* Глобальные стили для проекта, их можно дополнять и менять по желанию */
+/* Сброс браузерных отступов и общие правила для элементов. */
 
 *,
 *::before,
@@ -7,7 +7,6 @@
 }
 
 body {
-  min-inline-size: 375px;
   max-inline-size: 1440px;
   margin: 0 auto;
 }
@@ -20,6 +19,15 @@ h5,
 h6,
 p {
   margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
 }
 
 ul {
@@ -36,7 +44,5 @@ picture {
 button,
 a {
   color: currentColor;
-  font-family: inherit;
-  font-size: inherit;
-  line-height: inherit;
+  font: inherit;
 }
